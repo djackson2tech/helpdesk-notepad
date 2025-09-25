@@ -1,4 +1,5 @@
 import SwiftUI
+internal import Combine
 
 struct ToastMessage: Identifiable, Equatable {
     enum Style {

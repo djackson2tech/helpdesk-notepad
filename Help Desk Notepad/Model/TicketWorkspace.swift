@@ -1,7 +1,10 @@
 import Foundation
 import AppKit
+internal import Combine
 
 final class TicketWorkspace: ObservableObject {
+    var objectWillChange: ObservableObjectPublisher
+
     @Published var ticket: Ticket
     @Published var isFloating: Bool = true
     @Published var compactMode: Bool = false
