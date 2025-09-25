@@ -1,350 +1,481 @@
 // !$*UTF8*$!
 {
-	archiveVersion = 1;
-	classes = {
-	};
-	objectVersion = 77;
-	objects = {
+        archiveVersion = 1;
+        classes = {
+        };
+        objectVersion = 77;
+        objects = {
+
+/* Begin PBXBuildFile section */
+                F0B001000000000000000001 /* TicketHelperApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0A001000000000000000001 /* TicketHelperApp.swift */; };
+                F0B001000000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0A001000000000000000002 /* ContentView.swift */; };
+                F0B001000000000000000003 /* TicketFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0A001000000000000000003 /* TicketFormatter.swift */; };
+                F0B001000000000000000004 /* SlackPoster.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0A001000000000000000004 /* SlackPoster.swift */; };
+                F0B001000000000000000005 /* CSVLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0A001000000000000000005 /* CSVLogger.swift */; };
+                F0B001000000000000000006 /* LoggedTicket.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0A001000000000000000006 /* LoggedTicket.swift */; };
+                F0B001000000000000000007 /* CSVParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0A001000000000000000007 /* CSVParser.swift */; };
+                F0B001000000000000000008 /* FloatingWindowAccessor.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0A001000000000000000008 /* FloatingWindowAccessor.swift */; };
+                F0B001000000000000000009 /* PreferencesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0A001000000000000000009 /* PreferencesView.swift */; };
+                F0B00100000000000000000A /* Ticket.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0A00100000000000000000A /* Ticket.swift */; };
+                F0B00100000000000000000B /* TicketWorkspace.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0A00100000000000000000B /* TicketWorkspace.swift */; };
+                F0B00100000000000000000C /* TechnicianResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0A00100000000000000000C /* TechnicianResolver.swift */; };
+                F0B00100000000000000000D /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0A00100000000000000000D /* AppSettings.swift */; };
+                F0B00100000000000000000E /* GlobalHotkeys.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0A00100000000000000000E /* GlobalHotkeys.swift */; };
+                F0B00100000000000000000F /* ToastHUD.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0A00100000000000000000F /* ToastHUD.swift */; };
+                F0B001000000000000000010 /* WrapAwareTextEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0A001000000000000000010 /* WrapAwareTextEditor.swift */; };
+                F0B001000000000000000011 /* HotkeyCaptureField.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0A001000000000000000011 /* HotkeyCaptureField.swift */; };
+                F0B001000000000000000012 /* ActionDispatcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0A001000000000000000012 /* ActionDispatcher.swift */; };
+                F0B001000000000000000020 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F0A001000000000000000013 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		50AD4A542E82F4520061F489 /* Help Desk Notepad.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Help Desk Notepad.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+                50AD4A542E82F4520061F489 /* Help Desk Notepad.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Help Desk Notepad.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+                F0A001000000000000000001 /* TicketHelperApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TicketHelperApp.swift; sourceTree = "<group>"; };
+                F0A001000000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+                F0A001000000000000000003 /* TicketFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TicketFormatter.swift; sourceTree = "<group>"; };
+                F0A001000000000000000004 /* SlackPoster.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlackPoster.swift; sourceTree = "<group>"; };
+                F0A001000000000000000005 /* CSVLogger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CSVLogger.swift; sourceTree = "<group>"; };
+                F0A001000000000000000006 /* LoggedTicket.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoggedTicket.swift; sourceTree = "<group>"; };
+                F0A001000000000000000007 /* CSVParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CSVParser.swift; sourceTree = "<group>"; };
+                F0A001000000000000000008 /* FloatingWindowAccessor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FloatingWindowAccessor.swift; sourceTree = "<group>"; };
+                F0A001000000000000000009 /* PreferencesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreferencesView.swift; sourceTree = "<group>"; };
+                F0A00100000000000000000A /* Ticket.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Ticket.swift; sourceTree = "<group>"; };
+                F0A00100000000000000000B /* TicketWorkspace.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TicketWorkspace.swift; sourceTree = "<group>"; };
+                F0A00100000000000000000C /* TechnicianResolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TechnicianResolver.swift; sourceTree = "<group>"; };
+                F0A00100000000000000000D /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+                F0A00100000000000000000E /* GlobalHotkeys.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlobalHotkeys.swift; sourceTree = "<group>"; };
+                F0A00100000000000000000F /* ToastHUD.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToastHUD.swift; sourceTree = "<group>"; };
+                F0A001000000000000000010 /* WrapAwareTextEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WrapAwareTextEditor.swift; sourceTree = "<group>"; };
+                F0A001000000000000000011 /* HotkeyCaptureField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotkeyCaptureField.swift; sourceTree = "<group>"; };
+                F0A001000000000000000012 /* ActionDispatcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActionDispatcher.swift; sourceTree = "<group>"; };
+                F0A001000000000000000013 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		50AD4A562E82F4520061F489 /* Help Desk Notepad */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "Help Desk Notepad";
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
-
 /* Begin PBXFrameworksBuildPhase section */
-		50AD4A512E82F4520061F489 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
+                50AD4A512E82F4520061F489 /* Frameworks */ = {
+                        isa = PBXFrameworksBuildPhase;
+                        buildActionMask = 2147483647;
+                        files = (
+                        );
+                        runOnlyForDeploymentPostprocessing = 0;
+                };
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		50AD4A4B2E82F4520061F489 = {
-			isa = PBXGroup;
-			children = (
-				50AD4A562E82F4520061F489 /* Help Desk Notepad */,
-				50AD4A552E82F4520061F489 /* Products */,
-			);
-			sourceTree = "<group>";
-		};
-		50AD4A552E82F4520061F489 /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				50AD4A542E82F4520061F489 /* Help Desk Notepad.app */,
-			);
-			name = Products;
-			sourceTree = "<group>";
-		};
+                50AD4A4B2E82F4520061F489 = {
+                        isa = PBXGroup;
+                        children = (
+                                50AD4A562E82F4520061F489 /* Help Desk Notepad */,
+                                50AD4A552E82F4520061F489 /* Products */,
+                        );
+                        sourceTree = "<group>";
+                };
+                50AD4A552E82F4520061F489 /* Products */ = {
+                        isa = PBXGroup;
+                        children = (
+                                50AD4A542E82F4520061F489 /* Help Desk Notepad.app */,
+                        );
+                        name = Products;
+                        sourceTree = "<group>";
+                };
+                50AD4A562E82F4520061F489 /* Help Desk Notepad */ = {
+                        isa = PBXGroup;
+                        children = (
+                                F0A001000000000000000001 /* TicketHelperApp.swift */,
+                                F0A001000000000000000002 /* ContentView.swift */,
+                                F0C001000000000000000001 /* Formatter */,
+                                F0C001000000000000000002 /* Slack */,
+                                F0C001000000000000000003 /* Logging */,
+                                F0C001000000000000000004 /* Window */,
+                                F0C001000000000000000005 /* Settings */,
+                                F0C001000000000000000006 /* Model */,
+                                F0C001000000000000000007 /* Support */,
+                                F0A001000000000000000013 /* Assets.xcassets */,
+                        );
+                        path = "Help Desk Notepad";
+                        sourceTree = "<group>";
+                };
+                F0C001000000000000000001 /* Formatter */ = {
+                        isa = PBXGroup;
+                        children = (
+                                F0A001000000000000000003 /* TicketFormatter.swift */,
+                        );
+                        path = Formatter;
+                        sourceTree = "<group>";
+                };
+                F0C001000000000000000002 /* Slack */ = {
+                        isa = PBXGroup;
+                        children = (
+                                F0A001000000000000000004 /* SlackPoster.swift */,
+                        );
+                        path = Slack;
+                        sourceTree = "<group>";
+                };
+                F0C001000000000000000003 /* Logging */ = {
+                        isa = PBXGroup;
+                        children = (
+                                F0A001000000000000000005 /* CSVLogger.swift */,
+                                F0A001000000000000000006 /* LoggedTicket.swift */,
+                                F0A001000000000000000007 /* CSVParser.swift */,
+                        );
+                        path = Logging;
+                        sourceTree = "<group>";
+                };
+                F0C001000000000000000004 /* Window */ = {
+                        isa = PBXGroup;
+                        children = (
+                                F0A001000000000000000008 /* FloatingWindowAccessor.swift */,
+                        );
+                        path = Window;
+                        sourceTree = "<group>";
+                };
+                F0C001000000000000000005 /* Settings */ = {
+                        isa = PBXGroup;
+                        children = (
+                                F0A001000000000000000009 /* PreferencesView.swift */,
+                        );
+                        path = Settings;
+                        sourceTree = "<group>";
+                };
+                F0C001000000000000000006 /* Model */ = {
+                        isa = PBXGroup;
+                        children = (
+                                F0A00100000000000000000A /* Ticket.swift */,
+                                F0A00100000000000000000B /* TicketWorkspace.swift */,
+                        );
+                        path = Model;
+                        sourceTree = "<group>";
+                };
+                F0C001000000000000000007 /* Support */ = {
+                        isa = PBXGroup;
+                        children = (
+                                F0A00100000000000000000D /* AppSettings.swift */,
+                                F0A001000000000000000012 /* ActionDispatcher.swift */,
+                                F0A001000000000000000011 /* HotkeyCaptureField.swift */,
+                                F0A00100000000000000000E /* GlobalHotkeys.swift */,
+                                F0A00100000000000000000F /* ToastHUD.swift */,
+                                F0A001000000000000000010 /* WrapAwareTextEditor.swift */,
+                                F0A00100000000000000000C /* TechnicianResolver.swift */,
+                        );
+                        path = Support;
+                        sourceTree = "<group>";
+                };
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		50AD4A532E82F4520061F489 /* Help Desk Notepad */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 50AD4A5F2E82F4530061F489 /* Build configuration list for PBXNativeTarget "Help Desk Notepad" */;
-			buildPhases = (
-				50AD4A502E82F4520061F489 /* Sources */,
-				50AD4A512E82F4520061F489 /* Frameworks */,
-				50AD4A522E82F4520061F489 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				50AD4A562E82F4520061F489 /* Help Desk Notepad */,
-			);
-			name = "Help Desk Notepad";
-			packageProductDependencies = (
-			);
-			productName = "Help Desk Notepad";
-			productReference = 50AD4A542E82F4520061F489 /* Help Desk Notepad.app */;
-			productType = "com.apple.product-type.application";
-		};
+                50AD4A532E82F4520061F489 /* Help Desk Notepad */ = {
+                        isa = PBXNativeTarget;
+                        buildConfigurationList = 50AD4A5F2E82F4530061F489 /* Build configuration list for PBXNativeTarget "Help Desk Notepad" */;
+                        buildPhases = (
+                                50AD4A502E82F4520061F489 /* Sources */,
+                                50AD4A512E82F4520061F489 /* Frameworks */,
+                                50AD4A522E82F4520061F489 /* Resources */,
+                        );
+                        buildRules = (
+                        );
+                        dependencies = (
+                        );
+                        name = "Help Desk Notepad";
+                        packageProductDependencies = (
+                        );
+                        productName = "Help Desk Notepad";
+                        productReference = 50AD4A542E82F4520061F489 /* Help Desk Notepad.app */;
+                        productType = "com.apple.product-type.application";
+                };
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		50AD4A4C2E82F4520061F489 /* Project object */ = {
-			isa = PBXProject;
-			attributes = {
-				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 2600;
-				LastUpgradeCheck = 2600;
-				TargetAttributes = {
-					50AD4A532E82F4520061F489 = {
-						CreatedOnToolsVersion = 26.0;
-					};
-				};
-			};
-			buildConfigurationList = 50AD4A4F2E82F4520061F489 /* Build configuration list for PBXProject "Help Desk Notepad" */;
-			developmentRegion = en;
-			hasScannedForEncodings = 0;
-			knownRegions = (
-				en,
-				Base,
-			);
-			mainGroup = 50AD4A4B2E82F4520061F489;
-			minimizedProjectReferenceProxies = 1;
-			preferredProjectObjectVersion = 77;
-			productRefGroup = 50AD4A552E82F4520061F489 /* Products */;
-			projectDirPath = "";
-			projectRoot = "";
-			targets = (
-				50AD4A532E82F4520061F489 /* Help Desk Notepad */,
-			);
-		};
+                50AD4A4C2E82F4520061F489 /* Project object */ = {
+                        isa = PBXProject;
+                        attributes = {
+                                BuildIndependentTargetsInParallel = 1;
+                                LastSwiftUpdateCheck = 2600;
+                                LastUpgradeCheck = 2600;
+                                TargetAttributes = {
+                                        50AD4A532E82F4520061F489 = {
+                                                CreatedOnToolsVersion = 26.0;
+                                        };
+                                };
+                        };
+                        buildConfigurationList = 50AD4A4F2E82F4520061F489 /* Build configuration list for PBXProject "Help Desk Notepad" */;
+                        developmentRegion = en;
+                        hasScannedForEncodings = 0;
+                        knownRegions = (
+                                en,
+                                Base,
+                        );
+                        mainGroup = 50AD4A4B2E82F4520061F489;
+                        minimizedProjectReferenceProxies = 1;
+                        preferredProjectObjectVersion = 77;
+                        productRefGroup = 50AD4A552E82F4520061F489 /* Products */;
+                        projectDirPath = "";
+                        projectRoot = "";
+                        targets = (
+                                50AD4A532E82F4520061F489 /* Help Desk Notepad */,
+                        );
+                };
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		50AD4A522E82F4520061F489 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
+                50AD4A522E82F4520061F489 /* Resources */ = {
+                        isa = PBXResourcesBuildPhase;
+                        buildActionMask = 2147483647;
+                        files = (
+                                F0B001000000000000000020 /* Assets.xcassets in Resources */,
+                        );
+                        runOnlyForDeploymentPostprocessing = 0;
+                };
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		50AD4A502E82F4520061F489 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
+                50AD4A502E82F4520061F489 /* Sources */ = {
+                        isa = PBXSourcesBuildPhase;
+                        buildActionMask = 2147483647;
+                        files = (
+                                F0B001000000000000000001 /* TicketHelperApp.swift in Sources */,
+                                F0B001000000000000000002 /* ContentView.swift in Sources */,
+                                F0B001000000000000000003 /* TicketFormatter.swift in Sources */,
+                                F0B001000000000000000004 /* SlackPoster.swift in Sources */,
+                                F0B001000000000000000005 /* CSVLogger.swift in Sources */,
+                                F0B001000000000000000006 /* LoggedTicket.swift in Sources */,
+                                F0B001000000000000000007 /* CSVParser.swift in Sources */,
+                                F0B001000000000000000008 /* FloatingWindowAccessor.swift in Sources */,
+                                F0B001000000000000000009 /* PreferencesView.swift in Sources */,
+                                F0B00100000000000000000A /* Ticket.swift in Sources */,
+                                F0B00100000000000000000B /* TicketWorkspace.swift in Sources */,
+                                F0B00100000000000000000C /* TechnicianResolver.swift in Sources */,
+                                F0B00100000000000000000D /* AppSettings.swift in Sources */,
+                                F0B00100000000000000000E /* GlobalHotkeys.swift in Sources */,
+                                F0B00100000000000000000F /* ToastHUD.swift in Sources */,
+                                F0B001000000000000000010 /* WrapAwareTextEditor.swift in Sources */,
+                                F0B001000000000000000011 /* HotkeyCaptureField.swift in Sources */,
+                                F0B001000000000000000012 /* ActionDispatcher.swift in Sources */,
+                        );
+                        runOnlyForDeploymentPostprocessing = 0;
+                };
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
-		50AD4A5D2E82F4530061F489 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
-				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
-				CLANG_ENABLE_MODULES = YES;
-				CLANG_ENABLE_OBJC_ARC = YES;
-				CLANG_ENABLE_OBJC_WEAK = YES;
-				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
-				CLANG_WARN_BOOL_CONVERSION = YES;
-				CLANG_WARN_COMMA = YES;
-				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
-				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
-				CLANG_WARN_EMPTY_BODY = YES;
-				CLANG_WARN_ENUM_CONVERSION = YES;
-				CLANG_WARN_INFINITE_RECURSION = YES;
-				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
-				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
-				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
-				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
-				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
-				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				COPY_PHASE_STRIP = NO;
-				DEBUG_INFORMATION_FORMAT = dwarf;
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_TESTABILITY = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu17;
-				GCC_DYNAMIC_NO_PIC = NO;
-				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_OPTIMIZATION_LEVEL = 0;
-				GCC_PREPROCESSOR_DEFINITIONS = (
-					"DEBUG=1",
-					"$(inherited)",
-				);
-				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
-				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
-				GCC_WARN_UNUSED_FUNCTION = YES;
-				GCC_WARN_UNUSED_VARIABLE = YES;
-				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
-				MTL_FAST_MATH = YES;
-				ONLY_ACTIVE_ARCH = YES;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
-				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
-			};
-			name = Debug;
-		};
-		50AD4A5E2E82F4530061F489 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
-				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
-				CLANG_ENABLE_MODULES = YES;
-				CLANG_ENABLE_OBJC_ARC = YES;
-				CLANG_ENABLE_OBJC_WEAK = YES;
-				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
-				CLANG_WARN_BOOL_CONVERSION = YES;
-				CLANG_WARN_COMMA = YES;
-				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
-				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
-				CLANG_WARN_EMPTY_BODY = YES;
-				CLANG_WARN_ENUM_CONVERSION = YES;
-				CLANG_WARN_INFINITE_RECURSION = YES;
-				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
-				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
-				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
-				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
-				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
-				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				COPY_PHASE_STRIP = NO;
-				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				ENABLE_NS_ASSERTIONS = NO;
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu17;
-				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
-				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
-				GCC_WARN_UNUSED_FUNCTION = YES;
-				GCC_WARN_UNUSED_VARIABLE = YES;
-				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				MTL_ENABLE_DEBUG_INFO = NO;
-				MTL_FAST_MATH = YES;
-				SWIFT_COMPILATION_MODE = wholemodule;
-			};
-			name = Release;
-		};
-		50AD4A602E82F4530061F489 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				ENABLE_APP_SANDBOX = YES;
-				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
-				GENERATE_INFOPLIST_FILE = YES;
-				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
-				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
-				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
-				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = 15.7;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "iwcs.Help-Desk-Notepad";
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				REGISTER_APP_GROUPS = YES;
-				SDKROOT = auto;
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
-				XROS_DEPLOYMENT_TARGET = 26.0;
-			};
-			name = Debug;
-		};
-		50AD4A612E82F4530061F489 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				ENABLE_APP_SANDBOX = YES;
-				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
-				GENERATE_INFOPLIST_FILE = YES;
-				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
-				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
-				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
-				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = 15.7;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "iwcs.Help-Desk-Notepad";
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				REGISTER_APP_GROUPS = YES;
-				SDKROOT = auto;
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
-				XROS_DEPLOYMENT_TARGET = 26.0;
-			};
-			name = Release;
-		};
+                50AD4A5D2E82F4530061F489 /* Debug */ = {
+                        isa = XCBuildConfiguration;
+                        buildSettings = {
+                                ALWAYS_SEARCH_USER_PATHS = NO;
+                                ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+                                CLANG_ANALYZER_NONNULL = YES;
+                                CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+                                CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+                                CLANG_ENABLE_MODULES = YES;
+                                CLANG_ENABLE_OBJC_ARC = YES;
+                                CLANG_ENABLE_OBJC_WEAK = YES;
+                                CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+                                CLANG_WARN_BOOL_CONVERSION = YES;
+                                CLANG_WARN_COMMA = YES;
+                                CLANG_WARN_CONSTANT_CONVERSION = YES;
+                                CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+                                CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+                                CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+                                CLANG_WARN_EMPTY_BODY = YES;
+                                CLANG_WARN_ENUM_CONVERSION = YES;
+                                CLANG_WARN_INFINITE_RECURSION = YES;
+                                CLANG_WARN_INT_CONVERSION = YES;
+                                CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+                                CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+                                CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+                                CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+                                CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+                                CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+                                CLANG_WARN_STRICT_PROTOTYPES = YES;
+                                CLANG_WARN_SUSPICIOUS_MOVE = YES;
+                                CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+                                CLANG_WARN_UNREACHABLE_CODE = YES;
+                                CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+                                COPY_PHASE_STRIP = NO;
+                                DEBUG_INFORMATION_FORMAT = dwarf;
+                                ENABLE_STRICT_OBJC_MSGSEND = YES;
+                                ENABLE_TESTABILITY = YES;
+                                ENABLE_USER_SCRIPT_SANDBOXING = YES;
+                                GCC_C_LANGUAGE_STANDARD = gnu17;
+                                GCC_DYNAMIC_NO_PIC = NO;
+                                GCC_NO_COMMON_BLOCKS = YES;
+                                GCC_OPTIMIZATION_LEVEL = 0;
+                                GCC_PREPROCESSOR_DEFINITIONS = (
+                                        "DEBUG=1",
+                                        "$(inherited)",
+                                );
+                                GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+                                GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+                                GCC_WARN_UNDECLARED_SELECTOR = YES;
+                                GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+                                GCC_WARN_UNUSED_FUNCTION = YES;
+                                GCC_WARN_UNUSED_VARIABLE = YES;
+                                LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+                                MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+                                MTL_FAST_MATH = YES;
+                                ONLY_ACTIVE_ARCH = YES;
+                                SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+                                SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+                        };
+                        name = Debug;
+                };
+                50AD4A5E2E82F4530061F489 /* Release */ = {
+                        isa = XCBuildConfiguration;
+                        buildSettings = {
+                                ALWAYS_SEARCH_USER_PATHS = NO;
+                                ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+                                CLANG_ANALYZER_NONNULL = YES;
+                                CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+                                CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+                                CLANG_ENABLE_MODULES = YES;
+                                CLANG_ENABLE_OBJC_ARC = YES;
+                                CLANG_ENABLE_OBJC_WEAK = YES;
+                                CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+                                CLANG_WARN_BOOL_CONVERSION = YES;
+                                CLANG_WARN_COMMA = YES;
+                                CLANG_WARN_CONSTANT_CONVERSION = YES;
+                                CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+                                CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+                                CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+                                CLANG_WARN_EMPTY_BODY = YES;
+                                CLANG_WARN_ENUM_CONVERSION = YES;
+                                CLANG_WARN_INFINITE_RECURSION = YES;
+                                CLANG_WARN_INT_CONVERSION = YES;
+                                CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+                                CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+                                CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+                                CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+                                CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+                                CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+                                CLANG_WARN_STRICT_PROTOTYPES = YES;
+                                CLANG_WARN_SUSPICIOUS_MOVE = YES;
+                                CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+                                CLANG_WARN_UNREACHABLE_CODE = YES;
+                                CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+                                COPY_PHASE_STRIP = NO;
+                                DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+                                ENABLE_NS_ASSERTIONS = NO;
+                                ENABLE_STRICT_OBJC_MSGSEND = YES;
+                                ENABLE_USER_SCRIPT_SANDBOXING = YES;
+                                GCC_C_LANGUAGE_STANDARD = gnu17;
+                                GCC_NO_COMMON_BLOCKS = YES;
+                                GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+                                GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+                                GCC_WARN_UNDECLARED_SELECTOR = YES;
+                                GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+                                GCC_WARN_UNUSED_FUNCTION = YES;
+                                GCC_WARN_UNUSED_VARIABLE = YES;
+                                LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+                                MTL_ENABLE_DEBUG_INFO = NO;
+                                MTL_FAST_MATH = YES;
+                                SWIFT_COMPILATION_MODE = wholemodule;
+                        };
+                        name = Release;
+                };
+                50AD4A602E82F4530061F489 /* Debug */ = {
+                        isa = XCBuildConfiguration;
+                        buildSettings = {
+                                ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+                                ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+                                CODE_SIGN_STYLE = Automatic;
+                                CURRENT_PROJECT_VERSION = 1;
+                                ENABLE_APP_SANDBOX = YES;
+                                ENABLE_PREVIEWS = YES;
+                                ENABLE_USER_SELECTED_FILES = readonly;
+                                GENERATE_INFOPLIST_FILE = YES;
+                                "INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+                                "INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+                                "INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+                                "INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+                                "INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+                                "INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+                                "INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+                                "INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+                                INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+                                INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+                                IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+                                LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+                                "LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+                                MACOSX_DEPLOYMENT_TARGET = 15.7;
+                                MARKETING_VERSION = 1.0;
+                                PRODUCT_BUNDLE_IDENTIFIER = "iwcs.Help-Desk-Notepad";
+                                PRODUCT_NAME = "$(TARGET_NAME)";
+                                REGISTER_APP_GROUPS = YES;
+                                SDKROOT = auto;
+                                STRING_CATALOG_GENERATE_SYMBOLS = YES;
+                                SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+                                SWIFT_APPROACHABLE_CONCURRENCY = YES;
+                                SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+                                SWIFT_EMIT_LOC_STRINGS = YES;
+                                SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+                                SWIFT_VERSION = 5.0;
+                                TARGETED_DEVICE_FAMILY = "1,2,7";
+                                XROS_DEPLOYMENT_TARGET = 26.0;
+                        };
+                        name = Debug;
+                };
+                50AD4A612E82F4530061F489 /* Release */ = {
+                        isa = XCBuildConfiguration;
+                        buildSettings = {
+                                ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+                                ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+                                CODE_SIGN_STYLE = Automatic;
+                                CURRENT_PROJECT_VERSION = 1;
+                                ENABLE_APP_SANDBOX = YES;
+                                ENABLE_PREVIEWS = YES;
+                                ENABLE_USER_SELECTED_FILES = readonly;
+                                GENERATE_INFOPLIST_FILE = YES;
+                                "INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+                                "INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+                                "INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+                                "INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+                                "INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+                                "INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+                                "INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+                                "INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+                                INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+                                INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+                                IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+                                LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+                                "LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+                                MACOSX_DEPLOYMENT_TARGET = 15.7;
+                                MARKETING_VERSION = 1.0;
+                                PRODUCT_BUNDLE_IDENTIFIER = "iwcs.Help-Desk-Notepad";
+                                PRODUCT_NAME = "$(TARGET_NAME)";
+                                REGISTER_APP_GROUPS = YES;
+                                SDKROOT = auto;
+                                STRING_CATALOG_GENERATE_SYMBOLS = YES;
+                                SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+                                SWIFT_APPROACHABLE_CONCURRENCY = YES;
+                                SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+                                SWIFT_EMIT_LOC_STRINGS = YES;
+                                SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+                                SWIFT_VERSION = 5.0;
+                                TARGETED_DEVICE_FAMILY = "1,2,7";
+                                XROS_DEPLOYMENT_TARGET = 26.0;
+                        };
+                        name = Release;
+                };
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		50AD4A4F2E82F4520061F489 /* Build configuration list for PBXProject "Help Desk Notepad" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				50AD4A5D2E82F4530061F489 /* Debug */,
-				50AD4A5E2E82F4530061F489 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		50AD4A5F2E82F4530061F489 /* Build configuration list for PBXNativeTarget "Help Desk Notepad" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				50AD4A602E82F4530061F489 /* Debug */,
-				50AD4A612E82F4530061F489 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
+                50AD4A4F2E82F4520061F489 /* Build configuration list for PBXProject "Help Desk Notepad" */ = {
+                        isa = XCConfigurationList;
+                        buildConfigurations = (
+                                50AD4A5D2E82F4530061F489 /* Debug */,
+                                50AD4A5E2E82F4530061F489 /* Release */,
+                        );
+                        defaultConfigurationIsVisible = 0;
+                        defaultConfigurationName = Release;
+                };
+                50AD4A5F2E82F4530061F489 /* Build configuration list for PBXNativeTarget "Help Desk Notepad" */ = {
+                        isa = XCConfigurationList;
+                        buildConfigurations = (
+                                50AD4A602E82F4530061F489 /* Debug */,
+                                50AD4A612E82F4530061F489 /* Release */,
+                        );
+                        defaultConfigurationIsVisible = 0;
+                        defaultConfigurationName = Release;
+                };
 /* End XCConfigurationList section */
-	};
-	rootObject = 50AD4A4C2E82F4520061F489 /* Project object */;
+        };
+        rootObject = 50AD4A4C2E82F4520061F489 /* Project object */;
 }
